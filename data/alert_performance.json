@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-04T19:35:07+00:00",
+ "updated_utc": "2026-12-11T03:56:35+00:00",
  "alerts": [
   {
    "ticker": "KPIL.NS",
@@ -11,8 +11,8 @@
    "alpha_90d": 5.63,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -5.52,
-   "alpha_to_date": -11.2
+   "ret_to_date": -5.42,
+   "alpha_to_date": -11.13
   },
   {
    "ticker": "GRANULES.NS",
@@ -24,8 +24,8 @@
    "alpha_90d": 6.38,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -0.39,
-   "alpha_to_date": -6.07
+   "ret_to_date": 0.35,
+   "alpha_to_date": -5.36
   },
   {
    "ticker": "ATUL.NS",
@@ -37,8 +37,8 @@
    "alpha_90d": -2.55,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -23.08,
-   "alpha_to_date": -28.76
+   "ret_to_date": -23.34,
+   "alpha_to_date": -29.05
   },
   {
    "ticker": "LUPIN.NS",
@@ -50,8 +50,8 @@
    "alpha_90d": -9.75,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -13.93,
-   "alpha_to_date": -19.61
+   "ret_to_date": -14.66,
+   "alpha_to_date": -20.37
   },
   {
    "ticker": "AFL",
@@ -63,8 +63,8 @@
    "alpha_90d": -8.96,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": 3.46,
-   "alpha_to_date": 6.51
+   "ret_to_date": 0.4,
+   "alpha_to_date": 6.91
   },
   {
    "ticker": "AUBANK.NS",
@@ -76,8 +76,8 @@
    "alpha_90d": 0.96,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -9.3,
-   "alpha_to_date": -14.98
+   "ret_to_date": -8.98,
+   "alpha_to_date": -14.69
   },
   {
    "ticker": "COALINDIA.NS",
@@ -89,8 +89,8 @@
    "alpha_90d": 5.96,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -6.3,
-   "alpha_to_date": -11.98
+   "ret_to_date": -6.79,
+   "alpha_to_date": -12.5
   },
   {
    "ticker": "CIEINDIA.NS",
@@ -102,8 +102,8 @@
    "alpha_90d": -12.48,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -14.74,
-   "alpha_to_date": -20.42
+   "ret_to_date": -17.1,
+   "alpha_to_date": -22.81
   },
   {
    "ticker": "RBLBANK.NS",
@@ -115,8 +115,8 @@
    "alpha_90d": 21.84,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": 8.28,
-   "alpha_to_date": 2.6
+   "ret_to_date": 14.18,
+   "alpha_to_date": 8.47
   },
   {
    "ticker": "ALGN",
@@ -128,8 +128,8 @@
    "alpha_90d": -24.56,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -17.96,
-   "alpha_to_date": -14.91
+   "ret_to_date": -23.05,
+   "alpha_to_date": -16.54
   },
   {
    "ticker": "JSWSTEEL.NS",
@@ -141,8 +141,8 @@
    "alpha_90d": 6.01,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": 7.55,
-   "alpha_to_date": 0.52
+   "ret_to_date": 6.26,
+   "alpha_to_date": -0.81
   },
   {
    "ticker": "EMCURE.NS",
@@ -154,8 +154,8 @@
    "alpha_90d": 11.87,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": 23.13,
-   "alpha_to_date": 16.1
+   "ret_to_date": 21.87,
+   "alpha_to_date": 14.8
   },
   {
    "ticker": "ENDURANCE.NS",
@@ -167,8 +167,8 @@
    "alpha_90d": -0.88,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -5.15,
-   "alpha_to_date": -11.11
+   "ret_to_date": 0.28,
+   "alpha_to_date": -5.71
   },
   {
    "ticker": "ANGELONE.NS",
@@ -180,8 +180,8 @@
    "alpha_90d": 0.94,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": 20.57,
-   "alpha_to_date": 15.17
+   "ret_to_date": 16.94,
+   "alpha_to_date": 11.51
   },
   {
    "ticker": "FEDERALBNK.NS",
@@ -193,8 +193,8 @@
    "alpha_90d": 1.83,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -1.19,
-   "alpha_to_date": -8.64
+   "ret_to_date": -2.16,
+   "alpha_to_date": -9.64
   },
   {
    "ticker": "KARURVYSYA.NS",
@@ -206,8 +206,8 @@
    "alpha_90d": 12.01,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -0.69,
-   "alpha_to_date": -8.14
+   "ret_to_date": -0.73,
+   "alpha_to_date": -8.21
   },
   {
    "ticker": "OBEROIRLTY.NS",
@@ -219,8 +219,8 @@
    "alpha_90d": -4.96,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": 5.07,
-   "alpha_to_date": -2.38
+   "ret_to_date": 3.32,
+   "alpha_to_date": -4.16
   },
   {
    "ticker": "BALL",
@@ -232,8 +232,8 @@
    "alpha_90d": -1.3,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": 7.92,
-   "alpha_to_date": 9.28
+   "ret_to_date": 3.44,
+   "alpha_to_date": 8.32
   },
   {
    "ticker": "ABSLAMC.NS",
@@ -245,8 +245,8 @@
    "alpha_90d": 0.82,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -8.01,
-   "alpha_to_date": -15.46
+   "ret_to_date": -9.54,
+   "alpha_to_date": -17.02
   },
   {
    "ticker": "RJF",
@@ -258,8 +258,8 @@
    "alpha_90d": -13.84,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -7.0,
-   "alpha_to_date": -5.25
+   "ret_to_date": -11.68,
+   "alpha_to_date": -6.42
   },
   {
    "ticker": "EOG",
@@ -271,8 +271,8 @@
    "alpha_90d": 7.21,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": 3.62,
-   "alpha_to_date": 5.37
+   "ret_to_date": 2.35,
+   "alpha_to_date": 7.61
   },
   {
    "ticker": "USHAMART.NS",
@@ -284,8 +284,8 @@
    "alpha_90d": -0.28,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -9.32,
-   "alpha_to_date": -14.79
+   "ret_to_date": -11.48,
+   "alpha_to_date": -16.98
   },
   {
    "ticker": "CUB.NS",
@@ -297,8 +297,8 @@
    "alpha_90d": 7.36,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": 5.58,
-   "alpha_to_date": 0.11
+   "ret_to_date": -3.02,
+   "alpha_to_date": -8.52
   },
   {
    "ticker": "CINF",
@@ -310,8 +310,8 @@
    "alpha_90d": -0.87,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": 8.26,
-   "alpha_to_date": 10.01
+   "ret_to_date": 3.98,
+   "alpha_to_date": 9.24
   },
   {
    "ticker": "BANDHANBNK.NS",
@@ -323,8 +323,8 @@
    "alpha_90d": -2.62,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -5.69,
-   "alpha_to_date": -11.16
+   "ret_to_date": -9.01,
+   "alpha_to_date": -14.51
   },
   {
    "ticker": "GL",
@@ -336,8 +336,8 @@
    "alpha_90d": -17.4,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -15.83,
-   "alpha_to_date": -14.08
+   "ret_to_date": -19.05,
+   "alpha_to_date": -13.79
   },
   {
    "ticker": "ZFCVINDIA.NS",
@@ -349,8 +349,8 @@
    "alpha_90d": -7.08,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -12.58,
-   "alpha_to_date": -17.77
+   "ret_to_date": -14.47,
+   "alpha_to_date": -19.69
   },
   {
    "ticker": "WELCORP.NS",
@@ -362,8 +362,8 @@
    "alpha_90d": 57.34,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": 44.55,
-   "alpha_to_date": 39.36
+   "ret_to_date": 36.5,
+   "alpha_to_date": 31.28
   },
   {
    "ticker": "JPPOWER.NS",
@@ -375,8 +375,8 @@
    "alpha_90d": -22.34,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -28.76,
-   "alpha_to_date": -33.95
+   "ret_to_date": -30.62,
+   "alpha_to_date": -35.84
   },
   {
    "ticker": "GESHIP.NS",
@@ -388,8 +388,8 @@
    "alpha_90d": 20.17,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": 24.28,
-   "alpha_to_date": 20.17
+   "ret_to_date": 21.34,
+   "alpha_to_date": 17.2
   },
   {
    "ticker": "NATIONALUM.NS",
@@ -401,8 +401,8 @@
    "alpha_90d": -11.41,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -19.24,
-   "alpha_to_date": -23.35
+   "ret_to_date": -21.21,
+   "alpha_to_date": -25.35
   },
   {
    "ticker": "GAIL.NS",
@@ -414,8 +414,8 @@
    "alpha_90d": 7.57,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": 9.72,
-   "alpha_to_date": 5.33
+   "ret_to_date": 17.01,
+   "alpha_to_date": 12.59
   },
   {
    "ticker": "AUROPHARMA.NS",
@@ -427,8 +427,8 @@
    "alpha_90d": 7.8,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": 13.72,
-   "alpha_to_date": 9.33
+   "ret_to_date": 14.12,
+   "alpha_to_date": 9.7
   },
   {
    "ticker": "GLENMARK.NS",
@@ -440,8 +440,8 @@
    "alpha_90d": 11.99,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": 26.51,
-   "alpha_to_date": 21.38
+   "ret_to_date": 28.99,
+   "alpha_to_date": 23.83
   },
   {
    "ticker": "FINCABLES.NS",
@@ -453,8 +453,8 @@
    "alpha_90d": -4.73,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -2.59,
-   "alpha_to_date": -7.72
+   "ret_to_date": -3.75,
+   "alpha_to_date": -8.91
   },
   {
    "ticker": "KAJARIACER.NS",
@@ -466,8 +466,8 @@
    "alpha_90d": -5.89,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": 3.96,
-   "alpha_to_date": -1.89
+   "ret_to_date": -4.57,
+   "alpha_to_date": -10.45
   },
   {
    "ticker": "HINDALCO.NS",
@@ -479,8 +479,8 @@
    "alpha_90d": -16.72,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -11.22,
-   "alpha_to_date": -17.07
+   "ret_to_date": -12.79,
+   "alpha_to_date": -18.67
   },
   {
    "ticker": "COP",
@@ -492,8 +492,8 @@
    "alpha_90d": 11.01,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": 6.19,
-   "alpha_to_date": 11.43
+   "ret_to_date": 4.4,
+   "alpha_to_date": 13.03
   },
   {
    "ticker": "CF",
@@ -505,8 +505,8 @@
    "alpha_90d": 0.83,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -4.27,
-   "alpha_to_date": 0.97
+   "ret_to_date": -7.68,
+   "alpha_to_date": 0.95
   },
   {
    "ticker": "OXY",
@@ -518,8 +518,8 @@
    "alpha_90d": -2.55,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -7.84,
-   "alpha_to_date": -2.6
+   "ret_to_date": -10.16,
+   "alpha_to_date": -1.53
   },
   {
    "ticker": "OIL.NS",
@@ -531,8 +531,8 @@
    "alpha_90d": -16.24,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -8.91,
-   "alpha_to_date": -16.24
+   "ret_to_date": -11.09,
+   "alpha_to_date": -18.45
   },
   {
    "ticker": "ECLERX.NS",
@@ -540,12 +540,12 @@
    "benchmark": "^NSEI",
    "ret_30d": -1.92,
    "alpha_30d": 2.83,
-   "ret_90d": null,
-   "alpha_90d": null,
+   "ret_90d": -15.62,
+   "alpha_90d": -26.21,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -20.25,
-   "alpha_to_date": -29.5
+   "ret_to_date": -17.9,
+   "alpha_to_date": -27.18
   },
   {
    "ticker": "KOTAKBANK.NS",
@@ -557,8 +557,8 @@
    "alpha_90d": null,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": 25.42,
-   "alpha_to_date": 15.56
+   "ret_to_date": 23.15,
+   "alpha_to_date": 13.26
   },
   {
    "ticker": "SAGILITY.NS",
@@ -570,8 +570,8 @@
    "alpha_90d": null,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -1.92,
-   "alpha_to_date": -13.13
+   "ret_to_date": -1.09,
+   "alpha_to_date": -12.33
   },
   {
    "ticker": "DEEPAKFERT.NS",
@@ -583,8 +583,8 @@
    "alpha_90d": null,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": 11.12,
-   "alpha_to_date": -0.09
+   "ret_to_date": 6.7,
+   "alpha_to_date": -4.54
   },
   {
    "ticker": "EMMVEE.NS",
@@ -596,8 +596,8 @@
    "alpha_90d": null,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -11.96,
-   "alpha_to_date": -26.35
+   "ret_to_date": -15.69,
+   "alpha_to_date": -30.11
   },
   {
    "ticker": "AIIL.NS",
@@ -609,8 +609,8 @@
    "alpha_90d": null,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -0.7,
-   "alpha_to_date": -16.07
+   "ret_to_date": -3.49,
+   "alpha_to_date": -18.89
   },
   {
    "ticker": "ACN",
@@ -622,8 +622,8 @@
    "alpha_90d": null,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -0.3,
-   "alpha_to_date": 4.34
+   "ret_to_date": -7.22,
+   "alpha_to_date": 0.83
   },
   {
    "ticker": "MPHASIS.NS",
@@ -635,21 +635,8 @@
    "alpha_90d": null,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -4.03,
-   "alpha_to_date": -17.52
-  },
-  {
-   "ticker": "BAJAJ-AUTO.NS",
-   "alert_date": "2026-10-29",
-   "benchmark": "^NSEI",
-   "ret_30d": 1.61,
-   "alpha_30d": -12.4,
-   "ret_90d": null,
-   "alpha_90d": null,
-   "ret_180d": null,
-   "alpha_180d": null,
-   "ret_to_date": -2.05,
-   "alpha_to_date": -13.87
+   "ret_to_date": -2.16,
+   "alpha_to_date": -15.68
   },
   {
    "ticker": "LODHA.NS",
@@ -661,60 +648,73 @@
    "alpha_90d": null,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": 19.05,
-   "alpha_to_date": 7.23
+   "ret_to_date": 11.36,
+   "alpha_to_date": -0.49
+  },
+  {
+   "ticker": "BAJAJ-AUTO.NS",
+   "alert_date": "2026-10-29",
+   "benchmark": "^NSEI",
+   "ret_30d": 1.61,
+   "alpha_30d": -12.4,
+   "ret_90d": null,
+   "alpha_90d": null,
+   "ret_180d": null,
+   "alpha_180d": null,
+   "ret_to_date": -1.52,
+   "alpha_to_date": -13.37
   },
   {
    "ticker": "HEROMOTOCO.NS",
    "alert_date": "2026-11-05",
    "benchmark": "^NSEI",
-   "ret_30d": null,
-   "alpha_30d": null,
+   "ret_30d": -1.8,
+   "alpha_30d": -7.44,
    "ret_90d": null,
    "alpha_90d": null,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -2.79,
-   "alpha_to_date": -7.32
+   "ret_to_date": -2.21,
+   "alpha_to_date": -6.77
   },
   {
    "ticker": "SHRIPISTON.NS",
    "alert_date": "2026-11-05",
    "benchmark": "^NSEI",
-   "ret_30d": null,
-   "alpha_30d": null,
+   "ret_30d": -2.52,
+   "alpha_30d": -8.16,
    "ret_90d": null,
    "alpha_90d": null,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -0.56,
-   "alpha_to_date": -5.09
+   "ret_to_date": 0.18,
+   "alpha_to_date": -4.38
   },
   {
    "ticker": "LTFOODS.NS",
    "alert_date": "2026-11-06",
    "benchmark": "^NSEI",
-   "ret_30d": null,
-   "alpha_30d": null,
+   "ret_30d": -2.76,
+   "alpha_30d": -6.32,
    "ret_90d": null,
    "alpha_90d": null,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -3.99,
-   "alpha_to_date": -6.46
+   "ret_to_date": -1.59,
+   "alpha_to_date": -4.09
   },
   {
    "ticker": "CTSH",
    "alert_date": "2026-11-06",
    "benchmark": "^GSPC",
-   "ret_30d": null,
-   "alpha_30d": null,
+   "ret_30d": -0.78,
+   "alpha_30d": 1.31,
    "ret_90d": null,
    "alpha_90d": null,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": 2.62,
-   "alpha_to_date": 3.56
+   "ret_to_date": -2.66,
+   "alpha_to_date": 1.82
   },
   {
    "ticker": "FOX",
@@ -726,8 +726,8 @@
    "alpha_90d": null,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": 4.38,
-   "alpha_to_date": 8.13
+   "ret_to_date": 8.09,
+   "alpha_to_date": 15.28
   },
   {
    "ticker": "CVX",
@@ -739,8 +739,8 @@
    "alpha_90d": null,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -1.02,
-   "alpha_to_date": 2.73
+   "ret_to_date": -2.09,
+   "alpha_to_date": 5.1
   },
   {
    "ticker": "IPCALAB.NS",
@@ -752,8 +752,8 @@
    "alpha_90d": null,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": -2.96,
-   "alpha_to_date": -4.97
+   "ret_to_date": -4.24,
+   "alpha_to_date": -6.27
   },
   {
    "ticker": "ALLE",
@@ -765,8 +765,8 @@
    "alpha_90d": null,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": 2.98,
-   "alpha_to_date": 1.14
+   "ret_to_date": -1.65,
+   "alpha_to_date": 0.15
   },
   {
    "ticker": "TECHM.NS",
@@ -778,21 +778,8 @@
    "alpha_90d": null,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": 2.62,
-   "alpha_to_date": 3.21
-  },
-  {
-   "ticker": "TCS.NS",
-   "alert_date": "2026-12-03",
-   "benchmark": "^NSEI",
-   "ret_30d": null,
-   "alpha_30d": null,
-   "ret_90d": null,
-   "alpha_90d": null,
-   "ret_180d": null,
-   "alpha_180d": null,
-   "ret_to_date": 0.0,
-   "alpha_to_date": 0.0
+   "ret_to_date": 8.21,
+   "alpha_to_date": 8.77
   },
   {
    "ticker": "LEMONTREE.NS",
@@ -804,8 +791,34 @@
    "alpha_90d": null,
    "ret_180d": null,
    "alpha_180d": null,
-   "ret_to_date": 0.0,
-   "alpha_to_date": 0.0
+   "ret_to_date": -1.44,
+   "alpha_to_date": -1.47
+  },
+  {
+   "ticker": "TCS.NS",
+   "alert_date": "2026-12-03",
+   "benchmark": "^NSEI",
+   "ret_30d": null,
+   "alpha_30d": null,
+   "ret_90d": null,
+   "alpha_90d": null,
+   "ret_180d": null,
+   "alpha_180d": null,
+   "ret_to_date": 5.79,
+   "alpha_to_date": 5.76
+  },
+  {
+   "ticker": "ZENSARTECH.NS",
+   "alert_date": "2026-12-10",
+   "benchmark": "^NSEI",
+   "ret_30d": null,
+   "alpha_30d": null,
+   "ret_90d": null,
+   "alpha_90d": null,
+   "ret_180d": null,
+   "alpha_180d": null,
+   "ret_to_date": -1.93,
+   "alpha_to_date": -1.68
   }
  ]
 }
